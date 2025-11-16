@@ -1,0 +1,24 @@
+@startuml
+!include <C4/C4_Context>
+
+Person(client, "Клиент")
+Person(operator, "Оператор call-центра")
+
+System(website, "Website", "PHP и React.js")
+System_Ext(sms, "SMS-шлюз")
+System_Ext(abs, "АБС", "Delphi и СУБД на Oracle")
+System(ib, "Интернет-банк", "ASP.NET MVC 4.5 на основе .NET Framework 4.5 и СУБД MS SQL")
+System(ccp, "Call-center Platform", "веб-интерфейс на React.js, бэкенд на Java Spring Boot и базы PostgreSQL")
+System(api, "API-Gateway", "REST + MQ")
+System(dep, "Deposite Service", "Java/Spring Boot")
+
+Rel(client, website, "HTTPS")
+Rel(client, ib, "HTTPS")
+Rel(website, api, "REST - NewLead")
+Rel(ib, api, "REST - DepositApplication / Rate")
+Rel(api, ccp, "MQ event")
+Rel(operator, ccp, "Web UI")
+Rel(api, dep, "MQ / REST")
+Rel(dep, sms, "REST - OTP/SMS")
+Rel(dep, abs, "JDBC / PL-SQL\n(throttled)")
+@enduml
