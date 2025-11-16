@@ -1,0 +1,59 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" version="29.0.3">
+  <diagram name="Страница — 1" id="tQ9ZtY8XRTKmA2-2d63F">
+    <mxGraphModel dx="2178" dy="2209" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="_qSvMTb1nM9n5zHuY4jU-1" value="&lt;ol start=&quot;1&quot; style=&quot;box-sizing: inherit; margin-top: var(--size-300, var(--base-unit, calc(1rem * var(--base-ratio, 1)))); padding: 0 0 0 var(--size-700, calc(var(--base-unit, calc(1rem * var(--base-ratio, 1))) * 2)); white-space-collapse: preserve-breaks; list-style: none; counter-reset: ordered-list1 0; color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 18px; text-align: start; background-color: rgb(255, 255, 255);&quot;&gt;&lt;li style=&quot;box-sizing: inherit; position: relative;&quot;&gt;&lt;span style=&quot;box-sizing: inherit;&quot;&gt;Схему интеграции приложений с указанием участников процессов.&lt;/span&gt;&lt;/li&gt;&lt;/ol&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="160" y="-840" width="710" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="_qSvMTb1nM9n5zHuY4jU-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="_qSvMTb1nM9n5zHuY4jU-3" target="_qSvMTb1nM9n5zHuY4jU-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_qSvMTb1nM9n5zHuY4jU-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="_qSvMTb1nM9n5zHuY4jU-3" target="_qSvMTb1nM9n5zHuY4jU-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-255" y="-230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="_qSvMTb1nM9n5zHuY4jU-3" value="Клиент" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-270" y="-350" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="_qSvMTb1nM9n5zHuY4jU-4" value="Сотрудник отдела кредитования" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="-460" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="_qSvMTb1nM9n5zHuY4jU-5" value="Сотрудник отделения" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="-350" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="_qSvMTb1nM9n5zHuY4jU-6" value="Сотрудник call-центра" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="-230" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="_qSvMTb1nM9n5zHuY4jU-7" value="Сотрудник отдела депозитов" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" vertex="1" parent="1">
+          <mxGeometry x="50" y="-570" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="_qSvMTb1nM9n5zHuY4jU-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="_qSvMTb1nM9n5zHuY4jU-8" target="_qSvMTb1nM9n5zHuY4jU-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_qSvMTb1nM9n5zHuY4jU-8" value="&lt;span style=&quot;box-sizing: inherit; color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 18px; text-align: left; white-space-collapse: preserve-breaks; background-color: rgb(255, 255, 255);&quot;&gt;Система кол-центра&lt;/span&gt;&lt;span style=&quot;color: rgba(0, 0, 0, 0.85); font-family: &amp;quot;YS Text&amp;quot;, sans-serif; font-size: 18px; text-align: left; white-space-collapse: preserve-breaks; background-color: rgb(255, 255, 255);&quot;&gt;.&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="-230" width="150" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="_qSvMTb1nM9n5zHuY4jU-9" value="АБС" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="310" y="-570" width="170" height="310" as="geometry" />
+        </mxCell>
+        <mxCell id="_qSvMTb1nM9n5zHuY4jU-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.005;entryY=0.454;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="_qSvMTb1nM9n5zHuY4jU-4" target="_qSvMTb1nM9n5zHuY4jU-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_qSvMTb1nM9n5zHuY4jU-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.097;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="_qSvMTb1nM9n5zHuY4jU-7" target="_qSvMTb1nM9n5zHuY4jU-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_qSvMTb1nM9n5zHuY4jU-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.806;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="_qSvMTb1nM9n5zHuY4jU-5" target="_qSvMTb1nM9n5zHuY4jU-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_qSvMTb1nM9n5zHuY4jU-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.012;entryY=0.362;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="_qSvMTb1nM9n5zHuY4jU-6" target="_qSvMTb1nM9n5zHuY4jU-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
